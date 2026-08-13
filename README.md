@@ -1,30 +1,34 @@
 # IllumiLib Downloads
 
-Installers for the IllumiLib family of applications. **Downloads are on the
-[Releases page](https://github.com/illumilib/downloads/releases).**
+Installers for the IllumiLib family of applications.
 
-This repository holds published installers only — no source code.
-
-| Product | Platform | Status |
+| Product | What it does | Download |
 |---|---|---|
-| IllumiLib Personal Library | Windows x64 | Available |
-| IllumiLib Capture | — | Not yet published |
-| IllumiLib Listen | — | Not yet published |
+| **Personal Library** | Read and research your own books, with AI that answers from their actual text | **[Download](https://github.com/illumilib/personal-library/releases/latest)** |
+| **Capture** | Capture and organise source material for your library | **[Download](https://github.com/illumilib/capture/releases/latest)** |
+| **Listen** | Listen to your library with high-quality text-to-speech | **[Download](https://github.com/illumilib/listen/releases/latest)** |
+
+Each product has its own repository so that installed copies update themselves
+from the right place. This repository is only an index — it holds no installers
+and no source code.
 
 ## Installing on Windows
 
-The installers are not code-signed, so Windows SmartScreen will show
+The installers are not code-signed, so Windows SmartScreen shows
 **"Windows protected your PC — Unknown publisher"** the first time you run one.
-To continue, click **More info**, then **Run anyway**.
+Click **More info**, then **Run anyway**.
 
-This warning appears because the certificate that would identify the publisher
-has not been purchased, not because anything is wrong with the file. Every
-release is built and published from source by IllumiLib.
+The warning means a publisher certificate has not been purchased, not that
+anything is wrong with the file.
+
+## Updates
+
+Once installed, each application checks for new versions on its own and offers
+to install them. You should not need to return here after the first download.
 
 ## Licensing
 
-A licence key is required to use these applications. Downloading an installer
-does not grant a licence.
+A licence key is required to use these applications. Downloading does not grant
+a licence.
 
 © 2026 Ai Accelerator LLC of Colorado. All rights reserved.
-Licensed for personal use and protected under applicable copyright law.
